@@ -1,0 +1,96 @@
+
+
+.page {
+  padding: 50px 7%;
+  min-height: 80vh;
+  background: #f8faf7;
+}
+
+.page h1 {
+  color: #174d2b;
+  font-size: 34px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #777;
+  margin-bottom: 30px;
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.filters input,
+.filters select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  background: white;
+  font-size: 15px;
+  outline: none;
+}
+
+.filters input:focus,
+.filters select:focus {
+  border-color: #16803c;
+}
+
+.count {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.empty {
+  text-align: center;
+  padding: 70px 20px;
+  background: white;
+  border-radius: 10px;
+}
+
+.empty h2 {
+  color: #174d2b;
+}
+
+.empty p {
+  color: #777;
+  margin-top: 10px;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .filters {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .filters input {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 500px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .filters {
+    grid-template-columns: 1fr;
+  }
+
+  .filters input {
+    grid-column: auto;
+  }
+}

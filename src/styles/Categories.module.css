@@ -1,0 +1,60 @@
+
+.categories {
+  padding: 60px 7%;
+  text-align: center;
+}
+
+.categories h2 {
+  font-size: 32px;
+  color: #174d2b;
+  margin-bottom: 10px;
+}
+
+.categories > p {
+  color: #777;
+  margin-bottom: 35px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.card {
+  padding: 30px 15px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #222;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+}
+
+.emoji {
+  font-size: 55px;
+}
+
+.card h3 {
+  margin: 15px 0;
+  font-size: 20px;
+}
+
+.shop {
+  color: #16803c;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

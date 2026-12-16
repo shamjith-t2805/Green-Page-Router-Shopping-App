@@ -1,0 +1,173 @@
+
+.detailsPage {
+  padding: 40px 7%;
+  background: #f8faf7;
+  min-height: 80vh;
+}
+
+.breadcrumb {
+  margin-bottom: 30px;
+  color: #777;
+  font-size: 14px;
+}
+
+.breadcrumb a {
+  color: #16803c;
+  text-decoration: none;
+}
+
+.detailsContainer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  background: white;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.imageBox {
+  position: relative;
+}
+
+.imageBox img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.discount {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #16803c;
+  color: white;
+  padding: 8px 13px;
+  border-radius: 5px;
+}
+
+.info {
+  padding: 15px 0;
+}
+
+.category {
+  color: #16803c;
+  text-transform: capitalize;
+  font-weight: bold;
+}
+
+.info h1 {
+  color: #174d2b;
+  font-size: 32px;
+  margin: 15px 0;
+}
+
+.price {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.price span {
+  font-size: 28px;
+  color: #16803c;
+  font-weight: bold;
+}
+
+.price del {
+  color: #999;
+  font-size: 18px;
+}
+
+.description {
+  color: #666;
+  line-height: 1.8;
+  margin: 20px 0;
+}
+
+.stock {
+  color: #16803c;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+.quantity {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin: 25px 0;
+}
+
+.quantity button {
+  width: 35px;
+  height: 35px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.quantity strong {
+  font-size: 18px;
+}
+
+.total {
+  color: #174d2b;
+  margin-bottom: 20px;
+}
+
+.addButton {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  background: #16803c;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.addButton:hover {
+  background: #105e2b;
+}
+
+.continue {
+  display: inline-block;
+  margin-top: 22px;
+  color: #16803c;
+  text-decoration: none;
+}
+
+.notFound {
+  padding: 60px;
+  text-align: center;
+}
+
+.notFound a {
+  color: #16803c;
+}
+
+@media (max-width: 768px) {
+  .detailsContainer {
+    grid-template-columns: 1fr;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .imageBox img {
+    height: 300px;
+  }
+
+  .info h1 {
+    font-size: 25px;
+  }
+
+  .detailsPage {
+    padding: 25px 5%;
+  }
+}
